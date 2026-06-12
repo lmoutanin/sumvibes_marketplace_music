@@ -22,7 +22,7 @@
     "formidable": "^3.5.4",
     "framer-motion": "^12.29.2",
     "fs": "^0.0.1-security",
-    "joi": "^18.0.2",
+    "joi": "^18.2.1",
     "jpeg-exif": "^1.1.4",
     "jsonwebtoken": "^9.0.3",
     "lucide-react": "^0.563.0",
